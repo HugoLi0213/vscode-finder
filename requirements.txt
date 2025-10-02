@@ -1,0 +1,3 @@
+# Optional: Install this for detailed Windows file version info
+# Without it, the script will use product.json which works fine
+pywin32>=305
